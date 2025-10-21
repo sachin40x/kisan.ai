@@ -1,0 +1,9 @@
+{
+  "name": "Kisan.ai",
+  "short_name": "Kisan.ai",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#15803d",
+  "icons": []
+}
